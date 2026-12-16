@@ -420,10 +420,10 @@
 </head>
 <body>
 
-<!-- ── BLACK FRIDAY HERO BANNER ── -->
-<div id="bf-hero" style="background:linear-gradient(135deg,#0d0d1a 0%,#1a0a2e 40%,#0a1a0d 100%);color:#fff;font-family:'Inter',sans-serif;position:relative;overflow:hidden;">
+<!-- ── DELTA REIGN POKEMON CENTER ETB HERO BANNER ── -->
+<div id="dr-hero" style="background:linear-gradient(135deg,#0d0d1a 0%,#1a0a2e 40%,#0a1a0d 100%);color:#fff;font-family:'Inter',sans-serif;position:relative;overflow:hidden;">
   <!-- Background glow effects -->
-  <div style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 30% 50%,rgba(120,60,220,0.25) 0%,transparent 55%),radial-gradient(ellipse at 75% 30%,rgba(50,220,80,0.15) 0%,transparent 50%),radial-gradient(ellipse at 60% 80%,rgba(245,200,66,0.08) 0%,transparent 40%);"></div>
+  <div style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 30% 50%,rgba(120,60,220,0.25) 0%,transparent 55%),radial-gradient(ellipse at 75% 30%,rgba(50,220,80,0.15) 0%,transparent 50%),radial-gradient(ellipse at 60% 80%,rgba(100,180,255,0.08) 0%,transparent 40%);"></div>
   <!-- Animated lightning sparks -->
   <div style="position:absolute;inset:0;pointer-events:none;overflow:hidden;">
     <div style="position:absolute;top:10%;left:5%;width:2px;height:60px;background:linear-gradient(180deg,transparent,rgba(100,255,120,0.6),transparent);transform:rotate(15deg);animation:spark 3s ease-in-out infinite;"></div>
@@ -432,20 +432,21 @@
   </div>
   <style>
     @keyframes spark { 0%,100%{opacity:0;transform:scaleY(0.3) rotate(15deg)} 50%{opacity:1;transform:scaleY(1) rotate(15deg)} }
-    @keyframes bf-pulse { 0%,100%{box-shadow:0 0 20px rgba(245,200,66,0.4),0 0 40px rgba(245,200,66,0.2)} 50%{box-shadow:0 0 32px rgba(245,200,66,0.7),0 0 64px rgba(245,200,66,0.3)} }
-    @keyframes badge-glow { 0%,100%{box-shadow:0 0 8px rgba(233,69,96,0.6)} 50%{box-shadow:0 0 20px rgba(233,69,96,1),0 0 32px rgba(233,69,96,0.4)} }
+    @keyframes dr-pulse { 0%,100%{box-shadow:0 0 20px rgba(100,180,255,0.4),0 0 40px rgba(100,180,255,0.2)} 50%{box-shadow:0 0 32px rgba(100,180,255,0.7),0 0 64px rgba(100,180,255,0.3)} }
+    @keyframes gem-glow { 0%,100%{box-shadow:0 0 8px rgba(80,200,255,0.6)} 50%{box-shadow:0 0 20px rgba(80,200,255,1),0 0 32px rgba(80,200,255,0.4)} }
+    @keyframes chase-glow { 0%,100%{box-shadow:0 0 8px rgba(255,180,0,0.6)} 50%{box-shadow:0 0 20px rgba(255,180,0,1),0 0 32px rgba(255,180,0,0.4)} }
     @keyframes stock-tick { 0%,100%{opacity:1} 50%{opacity:0.6} }
-    .bf-cta-btn { transition:all 0.2s; }
-    .bf-cta-btn:hover { transform:translateY(-2px) scale(1.03); box-shadow:0 8px 32px rgba(245,200,66,0.5) !important; }
-    .bf-shopify-btn:hover { transform:translateY(-2px); opacity:0.92; }
+    .dr-cta-btn { transition:all 0.2s; }
+    .dr-cta-btn:hover { transform:translateY(-2px) scale(1.03); box-shadow:0 8px 32px rgba(100,180,255,0.5) !important; }
+    .dr-phone-btn:hover { transform:translateY(-2px); opacity:0.92; }
   </style>
   <div style="max-width:1100px;margin:0 auto;padding:40px 20px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;">
     <!-- Left: Text content -->
     <div style="position:relative;z-index:2;">
-      <!-- BF badge -->
-      <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(233,69,96,0.15);border:1px solid rgba(233,69,96,0.6);border-radius:999px;padding:5px 14px;margin-bottom:20px;animation:badge-glow 2s ease-in-out infinite;">
-        <span style="font-size:0.95rem;">🏷️</span>
-        <span style="font-size:0.78rem;font-weight:800;letter-spacing:0.08em;color:#E94560;text-transform:uppercase;">Black Friday Deal</span>
+      <!-- Badge -->
+      <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(80,200,255,0.12);border:1px solid rgba(80,200,255,0.5);border-radius:999px;padding:5px 14px;margin-bottom:20px;animation:gem-glow 2s ease-in-out infinite;">
+        <span style="font-size:0.95rem;">💎</span>
+        <span style="font-size:0.78rem;font-weight:800;letter-spacing:0.08em;color:#50C8FF;text-transform:uppercase;">In Stock Now</span>
       </div>
       <!-- Product name -->
       <h2 style="font-size:clamp(1.6rem,4vw,2.6rem);font-weight:900;line-height:1.1;margin-bottom:8px;letter-spacing:-0.5px;">
@@ -453,34 +454,47 @@
         <span style="color:#F5C842;">Pokémon Center</span> Edition ETB
       </h2>
       <p style="color:rgba(255,255,255,0.65);font-size:0.95rem;margin-bottom:24px;line-height:1.5;">Elite Trainer Box · Mega Rayquaza ex · Pokémon Center exclusive artwork</p>
-      <!-- Price block -->
-      <div style="display:flex;align-items:center;gap:16px;margin-bottom:20px;flex-wrap:wrap;">
-        <div style="background:rgba(245,200,66,0.12);border:2px solid #F5C842;border-radius:14px;padding:12px 24px;animation:bf-pulse 2.5s ease-in-out infinite;">
-          <div style="font-size:0.72rem;font-weight:700;color:#F5C842;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:2px;">Black Friday Price</div>
-          <div style="font-size:2.4rem;font-weight:900;color:#F5C842;line-height:1;">$109.99</div>
+
+      <!-- Highlight cards -->
+      <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:24px;">
+        <!-- Gem 7 highlight -->
+        <div style="display:flex;align-items:center;gap:12px;background:rgba(80,200,255,0.08);border:1px solid rgba(80,200,255,0.35);border-radius:12px;padding:12px 16px;animation:gem-glow 2.5s ease-in-out infinite;">
+          <span style="font-size:1.5rem;">💎</span>
+          <div>
+            <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.08em;color:#50C8FF;text-transform:uppercase;margin-bottom:2px;">Gem 7 Pull</div>
+            <div style="font-size:0.95rem;font-weight:700;color:#fff;">BGS 7 — Ultra-Rare Gem Pull</div>
+            <div style="font-size:0.78rem;color:rgba(255,255,255,0.55);">Rare Gem grade from this set · a true collector's find</div>
+          </div>
         </div>
-        <!-- Stock counter -->
+        <!-- Chase card highlight -->
+        <div style="display:flex;align-items:center;gap:12px;background:rgba(255,180,0,0.08);border:1px solid rgba(255,180,0,0.4);border-radius:12px;padding:12px 16px;animation:chase-glow 2.5s ease-in-out 0.5s infinite;">
+          <span style="font-size:1.5rem;">🌊</span>
+          <div>
+            <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.08em;color:#FFB400;text-transform:uppercase;margin-bottom:2px;">Chase Card</div>
+            <div style="font-size:0.95rem;font-weight:700;color:#fff;">Misty's Psyduck — Special Illustration Rare</div>
+            <div style="font-size:0.78rem;color:rgba(255,255,255,0.55);">The chase card of the set · highly sought after</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Price block -->
+      <div style="display:flex;align-items:center;gap:16px;margin-bottom:24px;flex-wrap:wrap;">
+        <div style="background:rgba(100,180,255,0.1);border:2px solid #50C8FF;border-radius:14px;padding:12px 24px;animation:dr-pulse 2.5s ease-in-out infinite;">
+          <div style="font-size:0.72rem;font-weight:700;color:#50C8FF;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:2px;">In-Store Price</div>
+          <div style="font-size:2.4rem;font-weight:900;color:#fff;line-height:1;">$124.99</div>
+        </div>
         <div style="text-align:center;">
           <div style="font-size:2rem;font-weight:900;color:#fff;animation:stock-tick 1.5s ease-in-out infinite;">19</div>
           <div style="font-size:0.72rem;font-weight:700;color:rgba(255,255,255,0.5);letter-spacing:0.06em;text-transform:uppercase;">In Stock</div>
         </div>
       </div>
-      <!-- Urgency bar -->
-      <div style="margin-bottom:24px;">
-        <div style="display:flex;justify-content:space-between;margin-bottom:6px;">
-          <span style="font-size:0.75rem;color:rgba(255,255,255,0.5);">Stock remaining</span>
-          <span style="font-size:0.75rem;font-weight:700;color:#E94560;">27 of 30 — selling fast 🔥</span>
-        </div>
-        <div style="background:rgba(255,255,255,0.1);border-radius:999px;height:6px;overflow:hidden;">
-          <div style="height:100%;width:90%;background:linear-gradient(90deg,#E94560,#F5C842);border-radius:999px;"></div>
-        </div>
-      </div>
+
       <!-- CTA buttons -->
       <div style="display:flex;gap:12px;flex-wrap:wrap;">
-        <a href="https://elburn.fun" target="_blank" class="bf-cta-btn" style="display:inline-flex;align-items:center;gap:8px;background:#F5C842;color:#1A1A2E;padding:14px 28px;border-radius:12px;font-weight:800;font-size:1rem;text-decoration:none;box-shadow:0 4px 24px rgba(245,200,66,0.4);">
+        <a href="https://elburn.fun" target="_blank" class="dr-cta-btn" style="display:inline-flex;align-items:center;gap:8px;background:#50C8FF;color:#0d0d1a;padding:14px 28px;border-radius:12px;font-weight:800;font-size:1rem;text-decoration:none;box-shadow:0 4px 24px rgba(80,200,255,0.4);">
           🛒 Buy Now — elburn.fun
         </a>
-        <a href="tel:+16303656671" class="bf-shopify-btn" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.08);border:1.5px solid rgba(255,255,255,0.25);color:#fff;padding:14px 24px;border-radius:12px;font-weight:700;font-size:0.95rem;text-decoration:none;">
+        <a href="tel:+16303656671" class="dr-phone-btn" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.08);border:1.5px solid rgba(255,255,255,0.25);color:#fff;padding:14px 24px;border-radius:12px;font-weight:700;font-size:0.95rem;text-decoration:none;">
           📞 Call to Hold
         </a>
       </div>
@@ -494,8 +508,8 @@
     <!-- Right: Product image -->
     <div style="position:relative;z-index:2;display:flex;justify-content:center;align-items:center;">
       <!-- Glow behind image -->
-      <div style="position:absolute;width:70%;height:70%;background:radial-gradient(ellipse,rgba(120,60,220,0.4) 0%,transparent 70%);filter:blur(30px);z-index:0;"></div>
-      <img src="images/delta-reign-etb.webp" alt="Pokémon Delta Reign Pokémon Center Edition Elite Trainer Box" style="position:relative;z-index:1;max-width:100%;max-height:380px;object-fit:contain;filter:drop-shadow(0 8px 32px rgba(100,50,200,0.5)) drop-shadow(0 0 16px rgba(126,232,126,0.3));border-radius:12px;">
+      <div style="position:absolute;width:70%;height:70%;background:radial-gradient(ellipse,rgba(80,120,220,0.4) 0%,transparent 70%);filter:blur(30px);z-index:0;"></div>
+      <img src="images/delta-reign-etb.webp" alt="Pokémon Delta Reign Pokémon Center Edition Elite Trainer Box" style="position:relative;z-index:1;max-width:100%;max-height:380px;object-fit:contain;filter:drop-shadow(0 8px 32px rgba(80,120,220,0.5)) drop-shadow(0 0 16px rgba(126,232,126,0.3));border-radius:12px;">
     </div>
   </div>
   <!-- Bottom strip -->
@@ -505,9 +519,8 @@
   <!-- Mobile responsive -->
   <style>
     @media(max-width:640px){
-      #bf-hero > div:first-of-type > div:first-child { display:none; } /* hide background glows on mobile for perf */
-      #bf-hero [style*="grid-template-columns:1fr 1fr"] { grid-template-columns:1fr !important; }
-      #bf-hero img { max-height:260px !important; }
+      #dr-hero [style*="grid-template-columns:1fr 1fr"] { grid-template-columns:1fr !important; }
+      #dr-hero img { max-height:260px !important; }
     }
   </style>
 </div>
